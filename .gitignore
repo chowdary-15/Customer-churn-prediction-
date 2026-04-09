@@ -1,0 +1,106 @@
+# =============================================================
+#  Churn Prediction Project — .gitignore
+# =============================================================
+
+# -------------------------------------
+# Data Files (too large / may be sensitive)
+# -------------------------------------
+data/
+*.csv
+*.xlsx
+*.json
+*.parquet
+
+# -------------------------------------
+# Trained Model Artifacts (use Git LFS or cloud storage)
+# -------------------------------------
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.pth
+
+# -------------------------------------
+# Python
+# -------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.so
+
+# -------------------------------------
+# Virtual Environments
+# -------------------------------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# -------------------------------------
+# Jupyter Notebooks
+# -------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------------------
+# Environment & Secrets
+# -------------------------------------
+.env
+.env.*
+*.env
+secrets.yaml
+config.local.yaml
+
+# -------------------------------------
+# IDE & Editor
+# -------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# -------------------------------------
+# OS Files
+# -------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------------
+# Logs & Temp
+# -------------------------------------
+*.log
+*.tmp
+*.bak
+logs/
+tmp/
+temp/
+
+# -------------------------------------
+# Testing & Coverage
+# -------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
